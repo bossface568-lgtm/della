@@ -1,0 +1,279 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Gift of the Magi Summary</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* SETUP */
+        * { box-sizing: border-box; }
+        body { background-color: #f5f3ef; margin: 0; padding: 32px; display: grid; justify-items: center; gap: 32px; }
+
+        .slide-container {
+            align-items: center;
+            background-color: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            display: flex;
+            flex-direction: column;
+            font-family: 'Arimo', sans-serif;
+            height: 720px;
+            justify-content: center;
+            overflow: hidden;
+            padding: 50px;
+            position: relative;
+            width: 1280px;
+            border: 1px solid #e6e1da;
+        }
+
+        /* Subtle elegant background details */
+        .slide-container::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-image: radial-gradient(circle at 90% 10%, rgba(197, 160, 89, 0.1) 0%, transparent 50%),
+                              radial-gradient(circle at 10% 90%, rgba(197, 160, 89, 0.1) 0%, transparent 50%);
+            z-index: 0;
+        }
+
+        .slide-container > * { position: relative; z-index: 1; }
+
+        /* TYPOGRAPHY */
+        .slide-title {
+            color: #2c3e50;
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            font-weight: 700;
+            margin: 0 0 35px 0;
+            text-align: left;
+            width: 100%;
+            border-bottom: 2px solid #c5a059; /* Elegant gold line */
+            padding-bottom: 15px;
+        }
+
+        p, li, td, th { font-size: 22px; line-height: 1.5; color: #5a5a5a; }
+        h3 { font-size: 32px; color: #2c3e50; margin: 0 0 15px 0; font-family: 'Playfair Display', serif; }
+
+        .content-area { display: flex; flex-direction: column; flex-grow: 1; justify-content: center; width: 100%; }
+
+        /* LAYOUTS */
+        .title-layout { text-align: center; }
+        .title-layout h1 { font-size: 80px; color: #2c3e50; margin: 0; font-family: 'Playfair Display', serif; }
+        .title-layout .subtitle { font-size: 28px; color: #c5a059; margin-top: 15px; font-style: italic; }
+
+        .two-column { display: flex; gap: 50px; align-items: center; width: 100%; }
+        .two-column > div { flex: 1; }
+
+        .image-wrapper { border: 1px solid #e0d9cd; border-radius: 12px; overflow: hidden; height: 380px; width: 100%; background: #faf9f6; }
+        .image-wrapper img { width: 100%; height: 100%; object-fit: contain; padding: 10px; }
+
+        .tile-container { display: flex; gap: 24px; width: 100%; }
+        .tile { background: #faf9f6; padding: 30px; border-radius: 16px; flex: 1; text-align: center; border: 1px solid #ebdcb9; }
+        .tile .icon { font-size: 48px; color: #c5a059; margin-bottom: 20px; }
+
+        .number-box { text-align: center; }
+        .number { font-size: 130px; font-weight: 700; color: #c5a059; line-height: 1; font-family: 'Playfair Display', serif; }
+        .number-label { font-size: 30px; color: #2c3e50; font-weight: 700; margin-top: 10px; }
+
+        .bullet-list { list-style: none; padding: 0; }
+        .bullet-list li { margin-bottom: 20px; position: relative; padding-left: 50px; }
+        .bullet-list i { position: absolute; left: 0; top: 5px; color: #c5a059; font-size: 28px; }
+
+        .table-layout table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.03); }
+        .table-layout th { background: #2c3e50; color: #fff; padding: 18px; text-align: left; font-family: 'Playfair Display', serif; font-size: 24px; }
+        .table-layout td { padding: 18px; border-bottom: 1px solid #f0edf6; }
+
+        .quote-layout blockquote { font-size: 38px; font-style: italic; border-left: 8px solid #c5a059; padding-left: 30px; margin: 0; color: #2c3e50; font-family: 'Playfair Display', serif; line-height: 1.4; }
+        .quote-layout cite { display: block; margin-top: 25px; font-size: 24px; color: #c5a059; text-align: right; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<!-- SLIDE 1: Title -->
+<div class="slide-container" id="slide1">
+    <div class="title-layout">
+        <h1>The Gift of the Magi</h1>
+        <p class="subtitle">A Simple Visual Summary for Your Exam</p>
+        <p style="margin-top: 40px; font-size: 22px;">By O. Henry &bull; A Story of True Love & Sacrifice</p>
+    </div>
+</div>
+
+<!-- SLIDE 2: Meet the Couple -->
+<div class="slide-container" id="slide2">
+    <h2 class="slide-title">Meet the Couple</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div>
+                <h3>Della & Jim Young</h3>
+                <p>They are a young, happily married couple. They love each other more than anything in the world.</p>
+                <p>But they have a big problem: <strong>they are very poor</strong>. Jim's weekly pay was cut from $30 down to $20, and they can barely pay rent.</p>
+            </div>
+            <div class="image-wrapper">
+                <!-- Fallback-friendly historical style illustration of a young couple -->
+                <img src="http://googleusercontent.com/image_collection/image_retrieval/1325439561081545638" alt="Young Victorian Couple Portrait">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SLIDE 3: The Big Problem -->
+<div class="slide-container" id="slide3">
+    <h2 class="slide-title">The Big Problem</h2>
+    <div class="content-area" style="text-align: center;">
+        <div class="number-box">
+            <div class="number">$1.87</div>
+            <div class="number-label">All the Money Della Has</div>
+        </div>
+        <p style="max-width: 800px; margin: 30px auto 0 auto; font-size: 24px;">
+            It is Christmas Eve! Della wants to buy Jim a beautiful gift, but she only has one dollar and eighty-seven cents. She flops onto her cheap couch and cries.
+        </p>
+    </div>
+</div>
+
+<!-- SLIDE 4: The Two Treasures -->
+<div class="slide-container" id="slide4">
+    <h2 class="slide-title">Their Two Great Treasures</h2>
+    <div class="content-area">
+        <p style="text-align: center; margin-bottom: 30px; font-size: 24px;">Even though they are poor, they own two prized possessions:</p>
+        <div class="tile-container">
+            <div class="tile">
+                <div class="icon"><i class="fa-solid fa-scissors"></i></div>
+                <h3>Della's Hair</h3>
+                <p>Long, beautiful brown hair that falls past her knees like a shining waterfall.</p>
+            </div>
+            <div class="tile">
+                <div class="icon"><i class="fa-solid fa-clock"></i></div>
+                <h3>Jim's Watch</h3>
+                <p>An incredibly valuable gold pocket watch that belonged to his father and grandfather.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SLIDE 5: Della's Sacrifice -->
+<div class="slide-container" id="slide5">
+    <h2 class="slide-title">Della's Hard Choice</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div>
+                <p>Della decides she must sell her hair to buy Jim a worthy gift. She visits a hair shop run by Madame Sofronie.</p>
+                <p>She cuts and sells her hair for <strong>$20</strong>.</p>
+                <p>With her new money, she buys a perfect, simple <strong>gold watch chain (platinum)</strong> for Jim's watch for $21.</p>
+            </div>
+            <div class="image-wrapper">
+                <img src="http://googleusercontent.com/image_collection/image_retrieval/13925568083429516795" alt="Gold pocket watch and chain" style="object-fit: contain;">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SLIDE 6: The Reunion and Surprise -->
+<div class="slide-container" id="slide6">
+    <h2 class="slide-title">The Shocking Gift</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div class="image-wrapper">
+                <img src="http://googleusercontent.com/image_collection/image_retrieval/13565967252495807268" alt="Beautiful hair combs" style="object-fit: contain;">
+            </div>
+            <div>
+                <p>Jim comes home and looks completely shocked to see Della's short, curled hair. He isn't angry, just stunned.</p>
+                <p>He hands Della her gift: <strong>The Combs</strong>.</p>
+                <p>They are the expensive, beautiful tortoise-shell combs she had wanted for her long hair. But now, her hair is gone!</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SLIDE 7: The Double Sacrifice -->
+<div class="slide-container" id="slide7">
+    <h2 class="slide-title">The Twist Ending</h2>
+    <div class="content-area">
+        <div class="tile-container">
+            <div class="tile" style="background-color: #fffdec;">
+                <div class="icon" style="color: #c5a059;"><i class="fa-solid fa-gift"></i></div>
+                <h3>Della's Gift to Jim</h3>
+                <p>She bought a luxury chain for his gold watch... but she had to cut and sell her <strong>hair</strong> to buy it.</p>
+            </div>
+            <div class="tile" style="background-color: #fffdec;">
+                <div class="icon" style="color: #c5a059;"><i class="fa-solid fa-heart"></i></div>
+                <h3>Jim's Gift to Della</h3>
+                <p>He bought expensive combs for her beautiful hair... but he had to sell his <strong>gold watch</strong> to buy them.</p>
+            </div>
+        </div>
+        <p style="text-align: center; margin-top: 30px; font-weight: bold; font-size: 24px; color: #2c3e50;">Both gave up their ultimate treasure to buy something for the other's treasure!</p>
+    </div>
+</div>
+
+<!-- SLIDE 8: Who are the "Magi"? -->
+<div class="slide-container" id="slide8">
+    <h2 class="slide-title">Who are the "Magi"?</h2>
+    <div class="content-area">
+        <div class="quote-layout">
+            <blockquote>"Of all who give gifts, these two were the wisest. Everywhere they are the wisest. They are the Magi."</blockquote>
+            <cite>— O. Henry</cite>
+        </div>
+        <p style="margin-top: 35px; text-align: justify; font-size: 22px;">
+            The original Magi were the wise men who brought valuable gifts to the baby Jesus. O. Henry says that Della and Jim are the real Magi. Even though their physical gifts are useless now, their sacrifice proved they have the greatest gift of all: <strong>unconditional love</strong>.
+        </p>
+    </div>
+</div>
+
+<!-- SLIDE 9: Simple Vocabulary -->
+<div class="slide-container" id="slide9">
+    <h2 class="slide-title">Exam Vocabulary Made Easy</h2>
+    <div class="content-area">
+        <div class="table-layout">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Complex Word</th>
+                        <th>Simple Meaning</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Parsimony</strong></td>
+                        <td>Trying very hard not to spend money (being stingy).</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Mendicancy Squad</strong></td>
+                        <td>Police who arrested beggars and homeless people.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Pier-glass</strong></td>
+                        <td>A very narrow mirror that fits between windows.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Cascade</strong></td>
+                        <td>A waterfall (used to describe Della's long hair).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- SLIDE 10: Revision Cheat Sheet -->
+<div class="slide-container" id="slide10">
+    <h2 class="slide-title">Revision Cheat Sheet</h2>
+    <div class="content-area">
+        <div class="bullet-list">
+            <ul>
+                <li><i class="fa-solid fa-circle-check"></i> <strong>Central Theme:</strong> Love is worth much more than any physical possession.</li>
+                <li><i class="fa-solid fa-circle-check"></i> <strong>Irony:</strong> They both bought accessories for treasures that no longer exist.</li>
+                <li><i class="fa-solid fa-circle-check"></i> <strong>Symbols:</strong> Gold Watch (Legacy/Time), Hair (Beauty/Identity), Combs & Chain (Sacrifice).</li>
+                <li><i class="fa-solid fa-circle-check"></i> <strong>The Author:</strong> O. Henry is famous for his stories with unexpected twist endings!</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+
+```
